@@ -20,6 +20,15 @@ https://bizai-evo.com/pdf/MLR-SIM_Mechanical&ControlCircuitSimulation.pdf
 自律ロボットが周囲を観測し、その情報を動作にどうつなげるかを研究しています。FreeCADとBlenderを使い、機体と作業環境を一緒に検討できるシミュレーション環境を開発しています。将来、研究した手法をロボットに実装して検証することを目指しています。  
 https://bizai-evo.com/pdf/AR-SIM__Autonomous_Robot_Simulation_PR_261103.pdf
 
+## PLC・制御設計と教育
+
+**PLCedi｜ラダー回路・操作盤・サーボ設定とZ世代向け教育機能付き**  
+ラダー回路の編集、操作盤の作成、サーボ設定と動作の模擬を1つの画面で行うWindowsアプリです。AIが設計を支援します。ミッション形式の学習機能があり、自分で書いた回路で仮想ラインを動かしながら学べます。
+
+- GitHub：https://github.com/evoaimaster-cyber/PLCedi
+- 詳細説明：https://bizai-evo.com/pdf/PLCedi_PR_v1r2.pdf
+- スライド説明：https://bizai-evo.com/pdf/PLCedi_Slide.pdf
+
 ## AIアプリ
 
 - **Audit2Build** — SEO・GEO・AIOの観点からWebページを診断し、改善案を出すWebアプリ。
