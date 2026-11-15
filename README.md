@@ -12,6 +12,18 @@ Blenderの3Dメカと、自作アプリ「PLCedi-B」の回路・操作盤をつ
 
 ▶ [デモ動画 Test-1を見る（MP4）](https://bizai-evo.com/Movi/Blemder_PLCedi-B_Demo_No1.mp4)
 
+## 実装アプリ：PLCedi：ラダー回路・操作盤・サーボ設定とZ世代教育機能付き
+
+ラダー回路の編集、操作盤の作成、サーボ設定と動作の模擬をまとめたWindowsアプリです。12課題のミッション、段階別の練習装置、お手本の回路、用語35語を備えています。
+
+AIとの相談、回路や部品の提案、ノウハウ帳、確認と承認の記録を実装しています。画像の貼り付けや、Claude Code・Codexなどの外部AIツールからのMCP接続機能も追加しています。実際のAIとWindows EXEを通した最終確認は残っています。
+
+- [詳細説明（PDF）](https://bizai-evo.com/pdf/PLCedi_PR_v1r2.pdf)
+- [スライド説明（PDF）](https://bizai-evo.com/pdf/PLCedi_Slide.pdf)
+- [説明動画（MP4）](https://bizai-evo.com/Movi/PLCedi_PR_Mov.mp4)
+- [note記事](https://note.com/rob_ai_master/n/na425622dc891)
+- [最新の開発情報](https://github.com/evoaimaster-cyber/PLCedi)
+
 ## ロボットシミュレーション
 
 **R-SIM｜メカ設計とロボットの干渉確認に使えるシミュレーター**  
@@ -25,17 +37,6 @@ https://bizai-evo.com/pdf/MLR-SIM_Mechanical&ControlCircuitSimulation.pdf
 **AR-SIM｜フィジカルAIの研究と将来の実装**  
 自律ロボットが周囲を観測し、その情報を動作にどうつなげるかを研究しています。FreeCADとBlenderを使い、機体と作業環境を一緒に検討できるシミュレーション環境を開発しています。将来、研究した手法をロボットに実装して検証することを目指しています。  
 https://bizai-evo.com/pdf/AR-SIM__Autonomous_Robot_Simulation_PR_261103.pdf
-
-## PLC・制御設計と教育
-
-**PLCedi｜ラダー回路・操作盤・サーボ設定とZ世代向け教育機能付き**  
-ラダー回路の編集、操作盤の作成、サーボ設定と動作の模擬をまとめたWindowsアプリです。12課題のミッション、段階別の練習装置、お手本の回路、用語35語を備えています。
-
-AIとの相談、回路や部品の提案、ノウハウ帳、確認と承認の記録を実装しています。画像の貼り付けや、Claude Code・Codexなどの外部AIツールからのMCP接続機能も追加しています。実際のAIとWindows EXEを通した最終確認は残っています。
-
-- 最新の開発情報（2026年11月15日更新）：https://github.com/evoaimaster-cyber/PLCedi
-- 詳細説明（旧版PDF）：https://bizai-evo.com/pdf/PLCedi_PR_v1r2.pdf
-- スライド説明（旧版PDF）：https://bizai-evo.com/pdf/PLCedi_Slide.pdf
 
 ## AIアプリ
 
