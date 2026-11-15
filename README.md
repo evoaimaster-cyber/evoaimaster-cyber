@@ -13,7 +13,7 @@ R-SIMは、AIによるメカ設計とロボットの干渉確認に、すでに�
 https://bizai-evo.com/cad-robot/r-sim/
 
 **MLR-SIM｜AI支援でLadder回路の作成を早める**  
-機構モデル、仮想PLC、自作の操作パネル「VCP」をつなぐ設備シミュレーターを開発しています。日本語ラダー／STエディター「PLCedi」も自作しています。AIで設備仕様の整理や回路の下書きを支援し、ラダー回路の作成と見直しにかかる工数を減らすことが目的です。  
+メカ・ロボット・操作盤・PLC回路・サーボ設定をつなぐ設備シミュレーターを開発しています。機械設計にFreeCADを使い、現在はBlender版「PLCedi-B」との連携開発を進めています。AIが設計をアシストし、ラダー回路の構築や動作確認にかかる工数を減らすことが目的です。  
 https://bizai-evo.com/pdf/MLR-SIM_Mechanical&ControlCircuitSimulation.pdf
 
 **AR-SIM｜フィジカルAIの研究と将来の実装**  
@@ -23,11 +23,13 @@ https://bizai-evo.com/pdf/AR-SIM__Autonomous_Robot_Simulation_PR_261103.pdf
 ## PLC・制御設計と教育
 
 **PLCedi｜ラダー回路・操作盤・サーボ設定とZ世代向け教育機能付き**  
-ラダー回路の編集、操作盤の作成、サーボ設定と動作の模擬を1つの画面で行うWindowsアプリです。AIが設計を支援します。ミッション形式の学習機能があり、自分で書いた回路で仮想ラインを動かしながら学べます。
+ラダー回路の編集、操作盤の作成、サーボ設定と動作の模擬をまとめたWindowsアプリです。12課題のミッション、段階別の練習装置、お手本の回路、用語35語を備えています。
 
-- GitHub：https://github.com/evoaimaster-cyber/PLCedi
-- 詳細説明：https://bizai-evo.com/pdf/PLCedi_PR_v1r2.pdf
-- スライド説明：https://bizai-evo.com/pdf/PLCedi_Slide.pdf
+AIとの相談、回路や部品の提案、ノウハウ帳、確認と承認の記録を実装しています。画像の貼り付けや、Claude Code・Codexなどの外部AIツールからのMCP接続機能も追加しています。実際のAIとWindows EXEを通した最終確認は残っています。
+
+- 最新の開発情報（2026年11月15日更新）：https://github.com/evoaimaster-cyber/PLCedi
+- 詳細説明（旧版PDF）：https://bizai-evo.com/pdf/PLCedi_PR_v1r2.pdf
+- スライド説明（旧版PDF）：https://bizai-evo.com/pdf/PLCedi_Slide.pdf
 
 ## AIアプリ
 
