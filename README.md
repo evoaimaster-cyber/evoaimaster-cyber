@@ -24,6 +24,19 @@ AIとの相談、回路や部品の提案、ノウハウ帳、確認と承認の
 - [note記事](https://note.com/rob_ai_master/n/na425622dc891)
 - [最新の開発情報](https://github.com/evoaimaster-cyber/PLCedi)
 
+## 実装アプリ：SEO/GEO/AIO診断改善・LP Coding・SNS診断改善
+
+**Audit2Build**
+
+- [WebAPP](https://app.audit2build.com/)
+- [紹介Page](https://audit2build.com/)
+
+## 動画アプリの紹介
+
+- [紹介動画（MP4）](https://bizai-evo.com/Movi/StoryVideosCreatedwithAI.mp4)
+- [PDF説明](https://bizai-evo.com/pdf/StoryVideosCreatedwithAI.pdf)
+- [note記事](https://note.com/rob_ai_master/n/n9b6b66183a28)
+
 ## ロボットシミュレーション
 
 **R-SIM｜メカ設計とロボットの干渉確認に使えるシミュレーター**  
@@ -40,7 +53,6 @@ https://bizai-evo.com/pdf/AR-SIM__Autonomous_Robot_Simulation_PR_261103.pdf
 
 ## AIアプリ
 
-- **Audit2Build** — SEO・GEO・AIOの観点からWebページを診断し、改善案を出すWebアプリ。
 - **QGA Scaler** — 複数の超解像モデルで画像を拡大し、元画像と並べて比較できるWindowsアプリ。
 
 ポートフォリオ  
