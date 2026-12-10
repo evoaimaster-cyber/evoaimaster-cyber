@@ -6,11 +6,13 @@ SIerを経営していたときには、オリジナルの搬送ロボットを�
 
 現在は、ロボットシミュレーターのほか、AIを使った業務向けWebアプリや画像処理ツールを開発しています。
 
-## 新作｜3Dメカと回路で動く仮想自動確認：Blemder+PLCedi-B（自作アプリ）
+## 新作｜操作盤とPLC回路で動かす 3D 装置セル：FreeCAD + MLR-SIM + PLCedi-B（自作アプリ）
 
-Blenderの3Dメカと、自作アプリ「PLCedi-B」の回路・操作盤をつないだ仮想動作確認のデモです。
+FreeCAD（無料）とオリジナルソフト「MLR-SIM」で設計した3Dの装置セルを、自作アプリ「PLCedi-B」の電気回路（ラダー）と操作盤で動かします。装置の動きはすべて回路に従い、3D画面とつながっています。メカ設計・回路設計・操作盤設計はAIが行い、人は指導と改善の指示を出します。設計工数と現地導入工数の削減がねらいです。
 
-▶ [デモ動画 Test-1を見る（MP4）](https://bizai-evo.com/Movi/Blemder_PLCedi-B_Demo_No1.mp4)
+- [詳細説明（PDF）](https://bizai-evo.com/PLCedi-B/MLR-SIM_PLCedi_PR.pdf)
+- [実演動画（MP4）](https://bizai-evo.com/Movi/PLCedi-B_demo.mp4)
+- [note記事](https://note.com/rob_ai_master/n/n49d931a92146)
 
 ## 実装アプリ：PLCedi：ラダー回路・操作盤・サーボ設定とZ世代教育機能付き
 
@@ -44,7 +46,7 @@ AIとの相談、回路や部品の提案、ノウハウ帳、確認と承認の
 [MR-SIM Concept](https://github.com/evoaimaster-cyber/cad-robot-cell-builder-pr/blob/main/MR-SIM-Concept.md)
 
 **MLR-SIM｜AI支援でLadder回路の作成を早める**  
-メカ・ロボット・操作盤・PLC回路・サーボ設定をつなぐ設備シミュレーターを開発しています。機械設計にFreeCADを使い、現在はBlender版「PLCedi-B」との連携開発を進めています。AIが設計をアシストし、ラダー回路の構築や動作確認にかかる工数を減らすことが目的です。  
+メカ・ロボット・操作盤・PLC回路・サーボ設定をつなぐ設備シミュレーターを開発しています。機械設計にFreeCADを使い、自作アプリ「PLCedi-B」の回路・操作盤とつないで装置セルを動かします。AIが設計をアシストし、ラダー回路の構築や動作確認にかかる工数を減らすことが目的です。  
 https://bizai-evo.com/pdf/MLR-SIM_Mechanical&ControlCircuitSimulation.pdf
 
 **AR-SIM｜フィジカルAIの研究と将来の実装**  
