@@ -42,6 +42,8 @@ Jw_cadの平面図をもとに、12㎡の書斎を入口から見た内観パー
 
 [平面図と内観パースを見る｜AIを使ったオリジナル作例](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/Jw-CAD-Perspective.md)
 
+[ブラウザーで書斎の360度ツアーを開く](https://bizai-evo.com/3d/%E6%9B%B8%E6%96%8E_%E3%83%AC%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0360%E5%BA%A6%E3%83%84%E3%82%A2%E3%83%BC.html)。マウスや矢印キーで6地点を巡り、各地点で室内を見回せます。
+
 ## 実装アプリ：SEO/GEO/AIO診断改善・LP Coding・SNS診断改善
 
 **Audit2Build**
