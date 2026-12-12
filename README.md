@@ -32,6 +32,8 @@ AIとの相談、回路や部品の提案、ノウハウ帳、確認と承認の
 
 [建築積算の試行内容と施工計画書の作成支援について](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/Jw-CAD-AI-Estimation.md)
 
+[積算の請負から始まる施工未来予想図（PDF）](https://bizai-evo.com/pdf/AI%E3%81%A83D%E3%81%A7%E6%8B%93%E3%81%8F%E6%AC%A1%E4%B8%96%E4%BB%A3%E5%BB%BA%E7%AF%89%E7%A9%8D%E7%AE%97.pdf)。図面をもとに、着工前に各工程の完了状態を見比べる活用例を紹介しています。
+
 ## 建築パースデザイン｜庭を望む書斎
 
 Jw_cadの平面図をもとに、12㎡の書斎を入口から見た内観パースにしました。昼の木漏れ日と、夕方の手元灯や書棚の明かりを、同じ視点で見比べられます。
