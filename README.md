@@ -26,6 +26,12 @@ AIとの相談、回路や部品の提案、ノウハウ帳、確認と承認の
 - [note記事](https://note.com/rob_ai_master/n/na425622dc891)
 - [最新の開発情報](https://github.com/evoaimaster-cyber/PLCedi)
 
+## Jw_cad × AI｜建築積算・施工計画書の作成支援
+
+外部仕上の数量積算で、Jw_cadによる製図・計測からExcelの数量調書・内訳書・質疑書の作成までを試行しました。改修工事の数量拾いや、新築・改修工事の施工計画書作成への活用案も紹介しています。
+
+[建築積算の試行内容と施工計画書の作成支援について](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/Jw-CAD-AI-Estimation.md)
+
 ## 実装アプリ：SEO/GEO/AIO診断改善・LP Coding・SNS診断改善
 
 **Audit2Build**
