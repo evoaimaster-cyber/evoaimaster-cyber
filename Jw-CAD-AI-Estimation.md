@@ -45,6 +45,12 @@ BizAI-Evo / AI支援工房
 
 [積算の請負から始まる施工未来予想図（PDF）](https://bizai-evo.com/pdf/AI%E3%81%A83D%E3%81%A7%E6%8B%93%E3%81%8F%E6%AC%A1%E4%B8%96%E4%BB%A3%E5%BB%BA%E7%AF%89%E7%A9%8D%E7%AE%97.pdf)
 
+### メーカー製品と仕様情報の活用
+
+サッシや照明のメーカー名・品番、造作材の仕様を、予想図の該当する部材にひも付ける活用案を紹介しています。
+
+[図面から作る施工と業務の未来予想図（PDF）](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/assets/publications/drawing-to-construction-and-work-forecast.pdf)
+
 ## 建築パースデザイン
 
 図面をもとに、家具の配置や仕上げ、照明の印象を伝える内観パースも制作します。公開用に作成した書斎の例では、Jw_cadの平面図と、入口から見た昼と夕方の完成イメージを並べました。
