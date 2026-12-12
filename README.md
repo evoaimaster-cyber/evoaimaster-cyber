@@ -32,6 +32,16 @@ AIとの相談、回路や部品の提案、ノウハウ帳、確認と承認の
 
 [建築積算の試行内容と施工計画書の作成支援について](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/Jw-CAD-AI-Estimation.md)
 
+## 建築パースデザイン｜庭を望む書斎
+
+Jw_cadの平面図をもとに、12㎡の書斎を入口から見た内観パースにしました。昼の木漏れ日と、夕方の手元灯や書棚の明かりを、同じ視点で見比べられます。
+
+| 昼景 | 夕景 |
+| :---: | :---: |
+| [![窓辺の机と読書椅子に木漏れ日が差す書斎](https://raw.githubusercontent.com/evoaimaster-cyber/evoaimaster-cyber/main/assets/garden-study/study-day.jpg)](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/Jw-CAD-Perspective.md) | [![手元灯と棚下照明を点けた夕方の書斎](https://raw.githubusercontent.com/evoaimaster-cyber/evoaimaster-cyber/main/assets/garden-study/study-dusk.jpg)](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/Jw-CAD-Perspective.md) |
+
+[平面図と内観パースを見る｜AIを使ったオリジナル作例](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/Jw-CAD-Perspective.md)
+
 ## 実装アプリ：SEO/GEO/AIO診断改善・LP Coding・SNS診断改善
 
 **Audit2Build**
