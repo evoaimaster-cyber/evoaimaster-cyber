@@ -8,6 +8,10 @@ BizAI-Evo / AI支援工房
 
 現在は、Jw_cadとExcelを活用し、建築図面からの数量拾い、図面間の照合、提出書類の作成を支援する仕組みを開発しています。
 
+## JW AI Agent 3D の自主制作事例
+
+[5案の図面54枚・JWW原本・数量調書・概算見積](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md)　／　[一室の改修費を工程別に見る](https://bizai-evo.com/jw-agent-3d/case04.html#cost)
+
 ## 建築積算で試行したこと
 
 外部仕上の数量積算で、設計図書の確認から、積算用の図面作成、数量の検算、Excel帳票の作成までを試行しました。

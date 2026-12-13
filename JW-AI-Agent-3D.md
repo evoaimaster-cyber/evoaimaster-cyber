@@ -1,0 +1,76 @@
+# JW AI Agent 3D｜図面から歩ける空間へ
+
+**JW-CAD AI Agent ＋ 3D Engine**　｜　AI支援工房
+
+[5案をブラウザで見る](https://bizai-evo.com/jw-agent-3d/)　／　[開発のきっかけを読む](https://note.com/rob_ai_master/n/nee10f9bd1383)
+
+カフェの北窓を60cm広げると、外がよく見える席が増えそうです。見積ではどこが変わるでしょうか。第1案では、窓の面積が1.08㎡増え、北面の塗装が同じ面積だけ減ります。窓本体は別途見積です。このように、**見た目の変化と、数量や金額が動いた理由**を一緒に確認するための作例を用意しました。
+
+## 図面・積算資料のダウンロード
+
+CADがない方も各作例の「図面」から直接拡大できます。PDFは図面集、Excelは数量と計算式付きの概算見積です。ZIPにJWW原本、PDF、Excelをまとめました。
+
+| 自主制作事例 | Webで図面を開く | 図面集 | 数量・見積 | JWW一式 |
+|---|---:|---|---|---|
+| [01　凪珈琲](https://bizai-evo.com/jw-agent-3d/case01.html) | [2枚](https://bizai-evo.com/jw-agent-3d/case01.html#drawings) | [PDF](assets/jw-agent-3d/plan01.pdf) | [Excel](assets/jw-agent-3d/estimate01.xlsx) | [ZIP](assets/jw-agent-3d/draw01.zip) |
+| [02　木庭の家](https://bizai-evo.com/jw-agent-3d/case02.html) | [36枚](https://bizai-evo.com/jw-agent-3d/case02.html#drawings) | [PDF](assets/jw-agent-3d/plan02.pdf) | [Excel](assets/jw-agent-3d/estimate02.xlsx) | [ZIP](assets/jw-agent-3d/draw02.zip) |
+| [03　日向の平屋](https://bizai-evo.com/jw-agent-3d/case03.html) | [8枚](https://bizai-evo.com/jw-agent-3d/case03.html#drawings) | [PDF](assets/jw-agent-3d/plan03.pdf) | [Excel](assets/jw-agent-3d/estimate03.xlsx) | [ZIP](assets/jw-agent-3d/draw03.zip) |
+| [04　風の仕事室](https://bizai-evo.com/jw-agent-3d/case04.html) | [4枚](https://bizai-evo.com/jw-agent-3d/case04.html#drawings) | [PDF](assets/jw-agent-3d/plan04.pdf) | [Excel](assets/jw-agent-3d/estimate04.xlsx) | [ZIP](assets/jw-agent-3d/draw04.zip) |
+| [05　窓辺の書棚](https://bizai-evo.com/jw-agent-3d/case05.html) | [4枚](https://bizai-evo.com/jw-agent-3d/case05.html#drawings) | [PDF](assets/jw-agent-3d/plan05.pdf) | [Excel](assets/jw-agent-3d/estimate05.xlsx) | [ZIP](assets/jw-agent-3d/draw05.zip) |
+
+全54枚は提案図と比較図の合計です。R1が提案、R0が変更前です。いずれも架空の計画で、金額は比較用の仮単価による試算です。実際の設計、施工、確認申請、発注には使用できません。
+
+## パースとウォークスルー
+
+[仕事室でカーテンを試す](https://bizai-evo.com/jw-agent-3d/case04.html#walk)　／　[二階建ての階段を体験する](https://bizai-evo.com/jw-agent-3d/case02.html#walk)
+
+1. 「パース」で窓を見て、カーテンを開閉します。無地・縦縞・格子の3種類を選べます。
+2. 「360°で見回す」で2地点を切り替えます。画面をドラッグして、窓や家具の方向へ視線を動かせます。
+3. 「自由に歩く」で矢印キーか画面の矢印を使用します。木庭の家では「階段を上る」「階段を下りる」も選べます。
+
+カーテンは居室や客席での提案用です。オリジナル柄で、メーカー製品の色や透過率は再現していません。布とレールの費用は各案の見積外です。自由歩行では軽快に動かすため、形状や照明を簡略化しています。
+
+## 5案の見どころ
+
+### 01　凪珈琲
+
+床48㎡の店舗。北窓の幅を1.8mから2.4mにすると、北の壁塗装は14.385㎡から13.305㎡へ。仕上8項目の概算は1,058,220円。窓本体・設備の価格は含めていません。
+
+[積算表](https://bizai-evo.com/jw-agent-3d/case01.html#cost) ｜ [窓幅の切替](https://bizai-evo.com/jw-agent-3d/nagi.html) ｜ [制作記事](https://note.com/rob_ai_master/n/n332feb756346)
+
+### 02　木庭の家
+
+南庭のある木造2階建て。延床面積96.00㎡と99.84㎡の2案で、土地込みの予算差は911,756円です。提案34枚と比較用2枚を収録しています。
+
+[概算見積](https://bizai-evo.com/jw-agent-3d/case02.html#cost) ｜ [間取りと階段](https://bizai-evo.com/jw-agent-3d/koniwa.html) ｜ [制作記事](https://note.com/rob_ai_master/n/nbfb8fcbf6e93)
+
+### 03　日向の平屋
+
+[![平屋の外観とLDK](assets/jw-agent-3d/cover4.jpg)](https://bizai-evo.com/jw-agent-3d/case03.html)
+
+土地代を1,250万円、総予算を4,600万円と仮定。浴室・洗面と二つの個室の広さを保って、床面積を8.64㎡削減しました。提案の総額は45,180,418円です。
+
+[予算を変えてみる](https://bizai-evo.com/jw-agent-3d/case03.html#calc) ｜ [数量と見積](https://bizai-evo.com/jw-agent-3d/case03.html#cost) ｜ [制作記事](https://note.com/rob_ai_master/n/n7a1b1b036d45)
+
+### 04　風の仕事室
+
+[![畳の部屋と改修後の仕事室](assets/jw-agent-3d/cover5.jpg)](https://bizai-evo.com/jw-agent-3d/case04.html)
+
+畳8枚を撤去し、床12.96㎡、壁紙30.60㎡、巾木13.50mを拾いました。養生と下地調整を含む仮見積は397,513円。机や書棚を入れる前の、工事直後の状態も確認できます。
+
+[工事の段階を切り替える](https://bizai-evo.com/jw-agent-3d/case04.html#process) ｜ [工程別の小計](https://bizai-evo.com/jw-agent-3d/case04.html#cost) ｜ [制作記事](https://note.com/rob_ai_master/n/n4261097b6fe8)
+
+### 05　窓辺の書棚
+
+[![書棚2台と書棚3台の利用例](assets/jw-agent-3d/cover6.jpg)](https://bizai-evo.com/jw-agent-3d/case05.html)
+
+幅800mmの独立した書棚を2台から3台へ。側板2枚、横板6枚、背板1枚が増え、搬入までの試算は75,305円増えます。壁への固定・補強は別途検討が必要です。
+
+[配置と余白を比較](https://bizai-evo.com/jw-agent-3d/case05.html#process) ｜ [部材別の積算](https://bizai-evo.com/jw-agent-3d/case05.html#cost) ｜ [制作記事](https://note.com/rob_ai_master/n/n8f3b98c56e42)
+
+## 制作のご相談
+
+積算は工種と対象図、パースは見たい場所と希望のアングルをお知らせください。納期と資料の有無を伺い、オンラインで作業範囲と費用をご案内します。
+
+- [建築積算・図面照査を依頼する　1工種5,000円〜](https://coconala.com/services/4581494)
+- [店舗内装パース・3Dウォークスルーを依頼する　15,000円〜](https://coconala.com/services/4581523)

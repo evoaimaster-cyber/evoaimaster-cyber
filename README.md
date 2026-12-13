@@ -16,6 +16,23 @@ Jw_cadで図面を照合し、図番・寸法・計算根拠を追える数量�
 図面とご指定の什器・仕上げ材をもとに、Blenderで店内を立体化します。入口からレジまでの見通しや棚を置いたときの通路の広さを、スマホやパソコンで視点を移しながら確認できます。  
 [**ココナラで店舗パースの見積りを相談する**](https://coconala.com/services/4581523) ｜ [制作の流れ（note）](https://note.com/rob_ai_master/n/n78813dc37066) ｜ [360度ツアーを試す（書斎の作例）](https://bizai-evo.com/3d/%E6%9B%B8%E6%96%8E_%E3%83%AC%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0360%E5%BA%A6%E3%83%84%E3%82%A2%E3%83%BC.html)
 
+### [JW AI Agent 3D｜図面と見積で見る5つの自主制作事例](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md)
+
+「窓を60cm広げたら、塗装は何㎡減る？」「平屋の幅を1.2m縮めたら、予算に収まる？」  
+図面を拡大し、室内を歩いて、変更した箇所と見積の行を見比べられます。パース・360°表示・自由歩行のどれでも、カーテンの開閉と柄を切り替えられます。
+
+[**全5案と図面54枚を見る**](https://bizai-evo.com/jw-agent-3d/) ｜ [積算・見積の見本](https://bizai-evo.com/jw-agent-3d/case04.html#cost) ｜ [カーテンを試す](https://bizai-evo.com/jw-agent-3d/case04.html#walk) ｜ [JWW・PDF・Excelの一覧](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md)
+
+| 作例 | 確認できること | 図面 | 拾いと概算 |
+|---|---|---:|---|
+| [凪珈琲](https://bizai-evo.com/jw-agent-3d/case01.html) | 北窓を広げると塗装は1.08㎡減少 | [2枚](https://bizai-evo.com/jw-agent-3d/case01.html#drawings) | [仕上8項目](https://bizai-evo.com/jw-agent-3d/case01.html#cost) |
+| [木庭の家](https://bizai-evo.com/jw-agent-3d/case02.html) | 階段を上り、2階の拡張と予算差を確認 | [36枚](https://bizai-evo.com/jw-agent-3d/case02.html#drawings) | [26項目の予算](https://bizai-evo.com/jw-agent-3d/case02.html#cost) |
+| [日向の平屋](https://bizai-evo.com/jw-agent-3d/case03.html) | 総予算から土地代の上限を逆算 | [8枚](https://bizai-evo.com/jw-agent-3d/case03.html#drawings) | [2案の比較](https://bizai-evo.com/jw-agent-3d/case03.html#cost) |
+| [風の仕事室](https://bizai-evo.com/jw-agent-3d/case04.html) | 畳の撤去、工事直後、家具配置後の比較 | [4枚](https://bizai-evo.com/jw-agent-3d/case04.html#drawings) | [改修の工程別](https://bizai-evo.com/jw-agent-3d/case04.html#cost) |
+| [窓辺の書棚](https://bizai-evo.com/jw-agent-3d/case05.html) | 収納が5区画増えると、板は何枚増えるか | [4枚](https://bizai-evo.com/jw-agent-3d/case05.html#drawings) | [2台と3台](https://bizai-evo.com/jw-agent-3d/case05.html#cost) |
+
+比較用の仮単価を使った架空の計画です。改訂前の図面を含みます。
+
 ## 新作｜操作盤とPLC回路で動かす 3D 装置セル：FreeCAD + MLR-SIM + PLCedi-B（自作アプリ）
 
 FreeCAD（無料）とオリジナルソフト「MLR-SIM」で設計した3Dの装置セルを、自作アプリ「PLCedi-B」の電気回路（ラダー）と操作盤で動かします。装置の動きはすべて回路に従い、3D画面とつながっています。メカ設計・回路設計・操作盤設計はAIが行い、人は指導と改善の指示を出します。設計工数と現地導入工数の削減がねらいです。

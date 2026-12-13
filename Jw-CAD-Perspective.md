@@ -4,6 +4,10 @@
 
 ![入口から見た昼の書斎。庭に面した窓の下に机、右壁に書棚、手前に読書椅子と丸テーブルを配置した内観パース](assets/garden-study/study-day.jpg)
 
+## JW AI Agent 3D の自主制作事例
+
+[5案の図面54枚・JWW原本・数量調書・概算見積](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md)　／　[パースと自由歩行で、カーテンを開閉して柄を変える](https://bizai-evo.com/jw-agent-3d/case04.html#walk)
+
 ## ブラウザーで書斎を見回す
 
 [360度ウォークスルーを開く](https://bizai-evo.com/3d/%E6%9B%B8%E6%96%8E_%E3%83%AC%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0360%E5%BA%A6%E3%83%84%E3%82%A2%E3%83%BC.html)
