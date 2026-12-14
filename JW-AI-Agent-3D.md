@@ -34,6 +34,10 @@ CADがない方も各作例の「図面」から直接拡大できます。PDF�
 
 ### 01　凪珈琲
 
+**7卓・20席の配置を体験する**　[自由に歩く・ブラインドを試す](https://bizai-evo.com/jw-agent-3d/nagi-seats.html) ｜ [満席パース5枚・着席寸法](https://bizai-evo.com/jw-agent-3d/nagi-full.html)
+
+西のベンチ側に14人、南窓側に6人。レジ前で椅子を350mm引くと、通路幅は960mmから610mmになります。20人と22人の座り方を図で比較できます。人物入りのパースはイメージで、寸法は配置データと3Dモデルで検討しました。追加家具とブラインドは下記の仕上見積には含めていません。
+
 床48㎡の店舗。北窓の幅を1.8mから2.4mにすると、北の壁塗装は14.385㎡から13.305㎡へ。仕上8項目の概算は1,058,220円。窓本体・設備の価格は含めていません。
 
 [積算表](https://bizai-evo.com/jw-agent-3d/case01.html#cost) ｜ [窓幅の切替](https://bizai-evo.com/jw-agent-3d/nagi.html) ｜ [制作記事](https://note.com/rob_ai_master/n/n332feb756346)
@@ -72,5 +76,7 @@ CADがない方も各作例の「図面」から直接拡大できます。PDF�
 
 積算は工種と対象図、パースは見たい場所と希望のアングルをお知らせください。納期と資料の有無を伺い、オンラインで作業範囲と費用をご案内します。
 
-- [建築積算・図面照査を依頼する　1工種5,000円〜](https://coconala.com/services/4581494)
-- [店舗内装パース・3Dウォークスルーを依頼する　15,000円〜](https://coconala.com/services/4581523)
+**メールで直接ご相談ください。** [info@bizai-evo.com](mailto:info@bizai-evo.com?subject=%E5%BB%BA%E7%AF%89%E7%A9%8D%E7%AE%97%E3%83%BB%E3%83%91%E3%83%BC%E3%82%B9%E5%88%B6%E4%BD%9C%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87)
+
+- [建築積算・図面照査　1工種5,000円〜](mailto:info@bizai-evo.com?subject=%E5%BB%BA%E7%AF%89%E7%A9%8D%E7%AE%97%E3%83%BB%E6%95%B0%E9%87%8F%E6%8B%BE%E3%81%84%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87)
+- [店舗内装パース・3Dウォークスルー　15,000円〜](mailto:info@bizai-evo.com?subject=%E3%83%91%E3%83%BC%E3%82%B9%E3%83%BB3D%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87)
