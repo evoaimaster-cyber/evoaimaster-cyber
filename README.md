@@ -8,7 +8,7 @@
 
 **ご依頼・お見積りは [info@bizai-evo.com](mailto:info@bizai-evo.com?subject=%E5%BB%BA%E7%AF%89%E7%A9%8D%E7%AE%97%E3%83%BB%E3%83%91%E3%83%BC%E3%82%B9%E5%88%B6%E4%BD%9C%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87) へ。** ご希望の作業と納期をお知らせください。
 
-**新作｜[木立のアプローチ　外構工事の8工程を3Dで体験する](https://bizai-evo.com/jw-agent-3d/case06.html)**  
+**新作｜[外構工事のアプローチ　外構工事の8工程を3Dで体験する](https://bizai-evo.com/jw-agent-3d/case06.html)**  
 門柱の下には何があるでしょうか。スマホで通路を歩き、同じ場所から工程を巻き戻すと、土に隠れた基礎が見えます。[埋戻し前の基礎を見る](https://bizai-evo.com/jw-agent-3d/case06.html#kiso) ｜ [8工程を写真のようなパースで比較する](https://bizai-evo.com/jw-agent-3d/case06-stages.jpg)
 
 [**店内を歩く**](https://bizai-evo.com/jw-agent-3d/nagi-seats.html)　｜　[**満席パース5枚と着席寸法**](https://bizai-evo.com/jw-agent-3d/nagi-full.html)　｜　[**図面56枚と積算・見積の見本**](https://bizai-evo.com/jw-agent-3d/)
@@ -40,7 +40,7 @@ Jw_cadで図面を照合し、図番・寸法・計算根拠を追える数量�
 | [日向の平屋](https://bizai-evo.com/jw-agent-3d/case03.html) | 総予算から土地代の上限を逆算 | [8枚](https://bizai-evo.com/jw-agent-3d/case03.html#drawings) | [2案の比較](https://bizai-evo.com/jw-agent-3d/case03.html#cost) |
 | [風の仕事室](https://bizai-evo.com/jw-agent-3d/case04.html) | 畳の撤去、工事直後、家具配置後の比較 | [4枚](https://bizai-evo.com/jw-agent-3d/case04.html#drawings) | [改修の工程別](https://bizai-evo.com/jw-agent-3d/case04.html#cost) |
 | [窓辺の書棚](https://bizai-evo.com/jw-agent-3d/case05.html) | 収納が5区画増えると、板は何枚増えるか | [4枚](https://bizai-evo.com/jw-agent-3d/case05.html#drawings) | [2台と3台](https://bizai-evo.com/jw-agent-3d/case05.html#cost) |
-| [木立のアプローチ](https://bizai-evo.com/jw-agent-3d/case06.html) | 掘削から植栽まで8工程を再生・逆再生 | [2枚](https://bizai-evo.com/jw-agent-3d/case06.html#drawings) | 舗装面積11.10㎡・見積なし |
+| [外構工事のアプローチ](https://bizai-evo.com/jw-agent-3d/case06.html) | 掘削から植栽まで8工程を再生・逆再生 | [2枚](https://bizai-evo.com/jw-agent-3d/case06.html#drawings) | 舗装面積11.10㎡・見積なし |
 
 すべて架空の計画です。図面の枚数は改訂前の比較図を含みます。第1〜5案の見積は仮単価による試算です。第6案の基礎は説明用の仮定で、施工・発注には使えません。
 
