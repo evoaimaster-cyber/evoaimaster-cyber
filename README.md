@@ -8,6 +8,9 @@
 
 **ご依頼・お見積りは [info@bizai-evo.com](mailto:info@bizai-evo.com?subject=%E5%BB%BA%E7%AF%89%E7%A9%8D%E7%AE%97%E3%83%BB%E3%83%91%E3%83%BC%E3%82%B9%E5%88%B6%E4%BD%9C%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87) へ。** ご希望の作業と納期をお知らせください。
 
+**新作｜[木立のアプローチ　外構工事の8工程を3Dでたどる](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md#exterior-06)**  
+スマホで玄関前を歩き、同じ場所から工程を巻き戻すと、完成後は土に隠れる基礎を確認できます。
+
 [**店内を歩く**](https://bizai-evo.com/jw-agent-3d/nagi-seats.html)　｜　[**満席パース5枚と着席寸法**](https://bizai-evo.com/jw-agent-3d/nagi-full.html)　｜　[**図面54枚と積算・見積の見本**](https://bizai-evo.com/jw-agent-3d/)
 
 [<img src="https://bizai-evo.com/jw-agent-3d/nagi-cafe-20seats.png" alt="凪珈琲の満席パース。開くと5つの視点と着席寸法を確認できます" width="620">](https://bizai-evo.com/jw-agent-3d/nagi-full.html)
@@ -23,12 +26,12 @@ Jw_cadで図面を照合し、図番・寸法・計算根拠を追える数量�
 図面とご指定の什器・仕上げ材をもとに、Blenderで店内を立体化します。入口からレジまでの見通しや棚を置いたときの通路の広さを、スマホやパソコンで視点を移しながら確認できます。  
 [**パース・3Dをメールで相談する**](mailto:info@bizai-evo.com?subject=%E3%83%91%E3%83%BC%E3%82%B9%E3%83%BB3D%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87) ｜ [制作の流れ（note）](https://note.com/rob_ai_master/n/n78813dc37066) ｜ [360度ツアーを試す（書斎の作例）](https://bizai-evo.com/3d/%E6%9B%B8%E6%96%8E_%E3%83%AC%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0360%E5%BA%A6%E3%83%84%E3%82%A2%E3%83%BC.html)
 
-### [JW AI Agent 3D｜図面と見積で見る5つの自主制作事例](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md)
+### [JW AI Agent 3D｜図面と3Dで見る6つの自主制作事例](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md)
 
 「窓を60cm広げたら、塗装は何㎡減る？」「平屋の幅を1.2m縮めたら、予算に収まる？」  
 図面を拡大し、室内を歩いて、変更した箇所と見積の行を見比べられます。パース・360°表示・自由歩行のどれでも、カーテンの開閉と柄を切り替えられます。
 
-[**全5案と図面54枚を見る**](https://bizai-evo.com/jw-agent-3d/) ｜ [積算・見積の見本](https://bizai-evo.com/jw-agent-3d/case04.html#cost) ｜ [カーテンを試す](https://bizai-evo.com/jw-agent-3d/case04.html#walk) ｜ [JWW・PDF・Excelの一覧](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md)
+[**第1〜5案の図面54枚を見る**](https://bizai-evo.com/jw-agent-3d/) ｜ [積算・見積の見本](https://bizai-evo.com/jw-agent-3d/case04.html#cost) ｜ [カーテンを試す](https://bizai-evo.com/jw-agent-3d/case04.html#walk) ｜ [JWW・PDF・Excelの一覧](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md)
 
 | 作例 | 確認できること | 図面 | 拾いと概算 |
 |---|---|---:|---|
@@ -37,8 +40,9 @@ Jw_cadで図面を照合し、図番・寸法・計算根拠を追える数量�
 | [日向の平屋](https://bizai-evo.com/jw-agent-3d/case03.html) | 総予算から土地代の上限を逆算 | [8枚](https://bizai-evo.com/jw-agent-3d/case03.html#drawings) | [2案の比較](https://bizai-evo.com/jw-agent-3d/case03.html#cost) |
 | [風の仕事室](https://bizai-evo.com/jw-agent-3d/case04.html) | 畳の撤去、工事直後、家具配置後の比較 | [4枚](https://bizai-evo.com/jw-agent-3d/case04.html#drawings) | [改修の工程別](https://bizai-evo.com/jw-agent-3d/case04.html#cost) |
 | [窓辺の書棚](https://bizai-evo.com/jw-agent-3d/case05.html) | 収納が5区画増えると、板は何枚増えるか | [4枚](https://bizai-evo.com/jw-agent-3d/case05.html#drawings) | [2台と3台](https://bizai-evo.com/jw-agent-3d/case05.html#cost) |
+| [木立のアプローチ](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md#exterior-06) | 掘削から植栽まで8工程を再生・逆再生 | 2枚 | 舗装11.10㎡・見積なし |
 
-比較用の仮単価を使った架空の計画です。改訂前の図面を含みます。
+すべて架空の計画です。図面の枚数は改訂前の比較図を含みます。第1〜5案の見積は仮単価による試算です。第6案の基礎は説明用の仮定です。
 
 ## ロボット・FAとAIアプリ開発
 
