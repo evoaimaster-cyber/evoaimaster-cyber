@@ -2,19 +2,26 @@
 
 ロボット・FAの上流エンジニアとして、自動化の企画・構想、機構の3D CAD設計、ロボットのプログラミングに携わってきました。ロボットシミュレーターに携わった経験は20年です。
 
-SIerを経営していたときには、オリジナルの搬送ロボットを自ら3D CADで設計し、製作から納品まで担当しました。メーカーの技術アドバイザーも経験しています。
+[**R-SIMでロボットと治具の干渉を確認する**](https://bizai-evo.com/cad-robot/r-sim/)　｜　[**ロボット・FAと3D設備の作例**](https://github.com/evoaimaster-cyber/MLR-SIM)　｜　[**建築の作例とご依頼**](https://bizai-evo.com/#architecture)
 
-現在は、ロボットシミュレーターのほか、AIを使った業務向けWebアプリや画像処理ツールを開発しています。
+## 建築積算・パース・3Dウォークスルーの請負を始めました
 
-## 建築積算・店舗パースのご依頼
+**ご依頼・お見積りは [info@bizai-evo.com](mailto:info@bizai-evo.com?subject=%E5%BB%BA%E7%AF%89%E7%A9%8D%E7%AE%97%E3%83%BB%E3%83%91%E3%83%BC%E3%82%B9%E5%88%B6%E4%BD%9C%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87) へ。** ご希望の作業と納期をお知らせください。
+
+[**店内を歩く**](https://bizai-evo.com/jw-agent-3d/nagi-seats.html)　｜　[**満席パース5枚と着席寸法**](https://bizai-evo.com/jw-agent-3d/nagi-full.html)　｜　[**図面54枚と積算・見積の見本**](https://bizai-evo.com/jw-agent-3d/)
+
+[<img src="https://bizai-evo.com/jw-agent-3d/nagi-cafe-20seats.png" alt="凪珈琲の満席パース。開くと5つの視点と着席寸法を確認できます" width="620">](https://bizai-evo.com/jw-agent-3d/nagi-full.html)
+
+**自主制作例「凪珈琲」｜48㎡・7卓・20席**  
+椅子を350mm引くと、レジ横の通路幅は960mmから610mmに。図面と3Dモデルで寸法を確かめ、満席の様子をAIパースにしました。
 
 **建築積算・数量拾い｜1工種 5,000円〜**  
 Jw_cadで図面を照合し、図番・寸法・計算根拠を追える数量調書と内訳明細をExcelで納品します。数量に影響する図面の食い違いは質疑書にまとめます。  
-[**ココナラで積算の見積りを相談する**](https://coconala.com/services/4581494) ｜ [作業の流れと納品物（note）](https://note.com/rob_ai_master/n/nb0b0a18f1673)
+[**積算をメールで相談する**](mailto:info@bizai-evo.com?subject=%E5%BB%BA%E7%AF%89%E7%A9%8D%E7%AE%97%E3%83%BB%E6%95%B0%E9%87%8F%E6%8B%BE%E3%81%84%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87) ｜ [作業の流れと納品物（note）](https://note.com/rob_ai_master/n/nb0b0a18f1673)
 
 **店舗の内装パース・3Dウォークスルー｜15,000円〜**  
 図面とご指定の什器・仕上げ材をもとに、Blenderで店内を立体化します。入口からレジまでの見通しや棚を置いたときの通路の広さを、スマホやパソコンで視点を移しながら確認できます。  
-[**ココナラで店舗パースの見積りを相談する**](https://coconala.com/services/4581523) ｜ [制作の流れ（note）](https://note.com/rob_ai_master/n/n78813dc37066) ｜ [360度ツアーを試す（書斎の作例）](https://bizai-evo.com/3d/%E6%9B%B8%E6%96%8E_%E3%83%AC%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0360%E5%BA%A6%E3%83%84%E3%82%A2%E3%83%BC.html)
+[**パース・3Dをメールで相談する**](mailto:info@bizai-evo.com?subject=%E3%83%91%E3%83%BC%E3%82%B9%E3%83%BB3D%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87) ｜ [制作の流れ（note）](https://note.com/rob_ai_master/n/n78813dc37066) ｜ [360度ツアーを試す（書斎の作例）](https://bizai-evo.com/3d/%E6%9B%B8%E6%96%8E_%E3%83%AC%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0360%E5%BA%A6%E3%83%84%E3%82%A2%E3%83%BC.html)
 
 ### [JW AI Agent 3D｜図面と見積で見る5つの自主制作事例](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md)
 
@@ -32,6 +39,12 @@ Jw_cadで図面を照合し、図番・寸法・計算根拠を追える数量�
 | [窓辺の書棚](https://bizai-evo.com/jw-agent-3d/case05.html) | 収納が5区画増えると、板は何枚増えるか | [4枚](https://bizai-evo.com/jw-agent-3d/case05.html#drawings) | [2台と3台](https://bizai-evo.com/jw-agent-3d/case05.html#cost) |
 
 比較用の仮単価を使った架空の計画です。改訂前の図面を含みます。
+
+## ロボット・FAとAIアプリ開発
+
+SIerを経営していたときには、オリジナルの搬送ロボットを自ら3D CADで設計し、製作から納品まで担当しました。メーカーの技術アドバイザーも経験しています。
+
+現在は、ロボットシミュレーターのほか、AIを使った業務向けWebアプリや画像処理ツールを開発しています。
 
 ## 新作｜操作盤とPLC回路で動かす 3D 装置セル：FreeCAD + MLR-SIM + PLCedi-B（自作アプリ）
 
