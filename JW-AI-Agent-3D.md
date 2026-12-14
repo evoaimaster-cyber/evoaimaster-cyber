@@ -17,7 +17,7 @@ CADがない方も各作例の「図面」から直接拡大できます。第1�
 | [03　日向の平屋](https://bizai-evo.com/jw-agent-3d/case03.html) | [8枚](https://bizai-evo.com/jw-agent-3d/case03.html#drawings) | [PDF](assets/jw-agent-3d/plan03.pdf) | [Excel](assets/jw-agent-3d/estimate03.xlsx) | [ZIP](assets/jw-agent-3d/draw03.zip) |
 | [04　風の仕事室](https://bizai-evo.com/jw-agent-3d/case04.html) | [4枚](https://bizai-evo.com/jw-agent-3d/case04.html#drawings) | [PDF](assets/jw-agent-3d/plan04.pdf) | [Excel](assets/jw-agent-3d/estimate04.xlsx) | [ZIP](assets/jw-agent-3d/draw04.zip) |
 | [05　窓辺の書棚](https://bizai-evo.com/jw-agent-3d/case05.html) | [4枚](https://bizai-evo.com/jw-agent-3d/case05.html#drawings) | [PDF](assets/jw-agent-3d/plan05.pdf) | [Excel](assets/jw-agent-3d/estimate05.xlsx) | [ZIP](assets/jw-agent-3d/draw05.zip) |
-| [06　木立のアプローチ](https://bizai-evo.com/jw-agent-3d/case06.html) | [2枚](https://bizai-evo.com/jw-agent-3d/case06.html#drawings) | [パース24枚](https://bizai-evo.com/jw-agent-3d/case06-stages.jpg) | 見積なし | [ZIP](https://bizai-evo.com/jw-agent-3d/draw06.zip) |
+| [06　外構工事のアプローチ](https://bizai-evo.com/jw-agent-3d/case06.html) | [2枚](https://bizai-evo.com/jw-agent-3d/case06.html#drawings) | [パース24枚](https://bizai-evo.com/jw-agent-3d/case06-stages.jpg) | 見積なし | [ZIP](https://bizai-evo.com/jw-agent-3d/draw06.zip) |
 
 全56枚は第1〜5案の提案図・比較図54枚と、第6案の計画図2枚の合計です。第1〜5案はR1が提案、R0が変更前です。第6案はR2です。いずれも架空の計画で、金額は比較用の仮単価による試算です。実際の設計、施工、確認申請、発注には使用できません。
 
@@ -75,7 +75,7 @@ CADがない方も各作例の「図面」から直接拡大できます。第1�
 
 <a id="exterior-06"></a>
 
-### 06　木立のアプローチ｜外構工事の未来予想図
+### 06　外構工事のアプローチ｜外構工事の未来予想図
 
 [**8工程を3Dで体験する**](https://bizai-evo.com/jw-agent-3d/case06.html) ｜ [埋戻し前の基礎から見る](https://bizai-evo.com/jw-agent-3d/case06.html#kiso) ｜ [24枚のパースを一覧で見る](https://bizai-evo.com/jw-agent-3d/case06-stages.jpg)
 
