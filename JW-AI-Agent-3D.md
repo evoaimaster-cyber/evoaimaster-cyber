@@ -2,13 +2,13 @@
 
 **JW-CAD AI Agent ＋ 3D Engine**　｜　AI支援工房
 
-[新作｜外構の8工程を見る](#exterior-06)　／　[第1〜5案をブラウザで見る](https://bizai-evo.com/jw-agent-3d/)　／　[開発のきっかけを読む](https://note.com/rob_ai_master/n/nee10f9bd1383)
+[新作｜外構の8工程を3Dで見る](https://bizai-evo.com/jw-agent-3d/case06.html)　／　[6案をブラウザで見る](https://bizai-evo.com/jw-agent-3d/)　／　[開発のきっかけを読む](https://note.com/rob_ai_master/n/nee10f9bd1383)
 
 カフェの北窓を60cm広げると、外がよく見える席が増えそうです。見積ではどこが変わるでしょうか。第1案では、窓の面積が1.08㎡増え、北面の塗装が同じ面積だけ減ります。窓本体は別途見積です。このように、**見た目の変化と、数量や金額が動いた理由**を一緒に確認するための作例を用意しました。
 
-## 第1〜5案の図面・積算資料のダウンロード
+## 図面・積算資料のダウンロード
 
-CADがない方も各作例の「図面」から直接拡大できます。PDFは図面集、Excelは数量と計算式付きの概算見積です。ZIPにJWW原本、PDF、Excelをまとめました。
+CADがない方も各作例の「図面」から直接拡大できます。第1〜5案はJWW原本・図面集PDF・数量と概算見積のExcelを収録。第6案には外構と基礎のJWW、工程パースとオフライン体験版を収録しています。
 
 | 自主制作事例 | Webで図面を開く | 図面集 | 数量・見積 | JWW一式 |
 |---|---:|---|---|---|
@@ -17,8 +17,9 @@ CADがない方も各作例の「図面」から直接拡大できます。PDF�
 | [03　日向の平屋](https://bizai-evo.com/jw-agent-3d/case03.html) | [8枚](https://bizai-evo.com/jw-agent-3d/case03.html#drawings) | [PDF](assets/jw-agent-3d/plan03.pdf) | [Excel](assets/jw-agent-3d/estimate03.xlsx) | [ZIP](assets/jw-agent-3d/draw03.zip) |
 | [04　風の仕事室](https://bizai-evo.com/jw-agent-3d/case04.html) | [4枚](https://bizai-evo.com/jw-agent-3d/case04.html#drawings) | [PDF](assets/jw-agent-3d/plan04.pdf) | [Excel](assets/jw-agent-3d/estimate04.xlsx) | [ZIP](assets/jw-agent-3d/draw04.zip) |
 | [05　窓辺の書棚](https://bizai-evo.com/jw-agent-3d/case05.html) | [4枚](https://bizai-evo.com/jw-agent-3d/case05.html#drawings) | [PDF](assets/jw-agent-3d/plan05.pdf) | [Excel](assets/jw-agent-3d/estimate05.xlsx) | [ZIP](assets/jw-agent-3d/draw05.zip) |
+| [06　木立のアプローチ](https://bizai-evo.com/jw-agent-3d/case06.html) | [2枚](https://bizai-evo.com/jw-agent-3d/case06.html#drawings) | [パース24枚](https://bizai-evo.com/jw-agent-3d/case06-stages.jpg) | 見積なし | [ZIP](https://bizai-evo.com/jw-agent-3d/draw06.zip) |
 
-第1〜5案の54枚は提案図と比較図の合計です。R1が提案、R0が変更前です。いずれも架空の計画で、金額は比較用の仮単価による試算です。実際の設計、施工、確認申請、発注には使用できません。
+全56枚は第1〜5案の提案図・比較図54枚と、第6案の計画図2枚の合計です。第1〜5案はR1が提案、R0が変更前です。第6案はR2です。いずれも架空の計画で、金額は比較用の仮単価による試算です。実際の設計、施工、確認申請、発注には使用できません。
 
 ## パースとウォークスルー
 
@@ -76,7 +77,11 @@ CADがない方も各作例の「図面」から直接拡大できます。PDF�
 
 ### 06　木立のアプローチ｜外構工事の未来予想図
 
-門柱の足元には、どんな基礎が隠れているのでしょうか。「木立のアプローチ」は、完成した玄関前から工事の途中に戻り、同じ視点で土の下を確認できる自主制作の3D作例です。
+[**8工程を3Dで体験する**](https://bizai-evo.com/jw-agent-3d/case06.html) ｜ [埋戻し前の基礎から見る](https://bizai-evo.com/jw-agent-3d/case06.html#kiso) ｜ [24枚のパースを一覧で見る](https://bizai-evo.com/jw-agent-3d/case06-stages.jpg)
+
+[<img src="https://bizai-evo.com/jw-agent-3d/case06-r2-2-3.jpg" alt="埋戻し前の基礎。広い底盤の上に門柱と袖壁の立上りが見える" width="45%">](https://bizai-evo.com/jw-agent-3d/case06.html#kiso) [<img src="https://bizai-evo.com/jw-agent-3d/case06-r2-2-7.jpg" alt="同じ位置から見た植栽後の門柱と袖壁" width="45%">](https://bizai-evo.com/jw-agent-3d/case06.html)
+
+門柱と袖壁を支える基礎は、土を戻すとほとんど見えません。「基礎寄り」を選び、工程04「基礎露出」と05「埋戻し」を切り替えてみてください。完成後の同じ場所を、工事の途中まで巻き戻して確認できます。
 
 | 工程 | 見比べるところ |
 |---|---|
@@ -85,11 +90,11 @@ CADがない方も各作例の「図面」から直接拡大できます。PDF�
 | 05 埋戻し → 06 門柱・袖壁 | 埋め戻したあとに残る部分と、その上に載る門柱の位置 |
 | 07 舗装直後 → 08 植栽後 | 木が入る前後で、門から玄関への見通しがどう変わるか |
 
-立ち位置と視線を保ったまま、工程を進めたり戻したりできます。スマホでは通路をタップして移動し、ドラッグして周囲を見回せます。パソコンでは矢印キーも使えます。
+「3Dで歩く」では、スマホで通路をタップして移動し、ドラッグして見回せます。工程を進めても、立ち位置と視線はそのままです。パソコンでは矢印キーにも対応しています。
 
-外構と基礎のJWW計画図2枚をもとに、正面・斜め・基礎寄りの3視点で計24枚のパースを制作しました。門柱の間は1,500mm、通路と玄関前の舗装面積は計11.10㎡です。
+[外構と基礎の図面を開く](https://bizai-evo.com/jw-agent-3d/case06.html#drawings) ｜ [JWW 2枚・パース24枚・オフライン体験版を保存する（ZIP 18 MB）](https://bizai-evo.com/jw-agent-3d/draw06.zip)
 
-工程の目盛りは実際の日数を示しません。基礎の形状と寸法は説明用の仮定で、実際の施工・発注には使えません。工事見積はこの作例に含めていません。
+門柱の間は1,500mm、舗装の計画面積は11.10㎡です。時間軸は8つの工程を表し、実際の日数は設定していません。基礎の形状・寸法は表示用の仮定です。構造設計、現場の施工手順、工事見積は含みません。
 
 ## 制作のご相談
 
