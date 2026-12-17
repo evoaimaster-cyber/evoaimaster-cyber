@@ -1,14 +1,12 @@
-# 庭を望む書斎
+# 内観・外観パースと3Dウォークスルー｜庭を望む書斎
 
 **Jw_cad × AI｜建築パースデザイン**　・　内法 4,000 × 3,000 mm　・　12㎡
 
+[**パース・3Dの制作費を試算する**](https://sekisan.bizai-evo.com/#artcalc)　｜　[スマホで店内を歩く](https://bizai-evo.com/jw-agent-3d/nagi-seats.html#free)　｜　[屋外で門扉を開けて歩く](https://bizai-evo.com/jw-agent-3d/case06.html#walk)
+
 ![入口から見た昼の書斎。庭に面した窓の下に机、右壁に書棚、手前に読書椅子と丸テーブルを配置した内観パース](assets/garden-study/study-day.jpg)
 
-## JW AI Agent 3D の自主制作事例
-
-[5案の図面54枚・JWW原本・数量調書・概算見積](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md)　／　[パースと自由歩行で、カーテンを開閉して柄を変える](https://bizai-evo.com/jw-agent-3d/case04.html#walk)
-
-## ブラウザーで書斎を見回す
+## 6つの視点で書斎を見回す
 
 [360度ウォークスルーを開く](https://bizai-evo.com/3d/%E6%9B%B8%E6%96%8E_%E3%83%AC%E3%83%B3%E3%83%80%E3%83%AA%E3%83%B3%E3%82%B0360%E5%BA%A6%E3%83%84%E3%82%A2%E3%83%BC.html)
 
@@ -30,10 +28,31 @@ Jw_cadの平面図をもとにBlenderで立体化し、入口・通路・窓辺�
 
 夕方は、机の上を手元灯で照らし、書棚には棚下照明を加えました。窓の外が暗くなるにつれ、視線が庭から本の背表紙やオークの木目へと移ります。
 
+## スマホで好きな場所へ移動する
+
+自由歩行の作例では、床や通路をタップして移動し、ドラッグで周囲を見回せます。パソコンでは矢印キーでも歩けます。
+
+| 作例 | 試せること |
+|---|---|
+| [凪珈琲の店内](https://bizai-evo.com/jw-agent-3d/nagi-seats.html#free) | 7卓の間を歩き、窓のブラインドを上げ下げして4色を比較 |
+| [木庭の家](https://bizai-evo.com/jw-agent-3d/case02.html#walk) | リビングから階段へ進み、2階の個室までの動線を確認 |
+| [風の仕事室](https://bizai-evo.com/jw-agent-3d/case04.html#walk) | 窓辺でカーテンの柄や開閉状態を変更 |
+| [外構工事のアプローチ](https://bizai-evo.com/jw-agent-3d/case06.html#walk) | 門扉を開けて玄関まで歩き、[基礎から完成までの12工程](https://bizai-evo.com/jw-agent-3d/case06.html#work-1)を確認 |
+
+凪珈琲では、[満席を描いた5枚のパース](https://bizai-evo.com/jw-agent-3d/nagi-full.html)、[手描き風のモノクロと水彩](https://bizai-evo.com/jw-agent-3d/case01.html#sketch)、[SNS用ショート動画（24秒）](https://bizai-evo.com/jw-agent-3d/case01.html#movie)もご覧いただけます。人物のいる場面はイメージ画像です。歩行時は空席です。
+
 ## 図面をもとにしたパース制作
 
 平面図とご希望の仕上げをもとに、家具の置き方や素材、照明の違いが伝わる内観パースを制作します。改修のご提案では、既存の写真と図面を参考に、改修後のイメージを同じ視点でお見せすることもできます。
 
 > この書斎は公開用に作成した架空の作例です。Jw_cad形式の平面図をもとに、家具・仕上げ・照明・庭の景色を提案し、AIで内観を描いています。パースは仕上がりを伝えるイメージです。寸法や納まりの確認には設計図書を使用します。
+
+### ご相談の前に
+
+内観・外観のどちらを見たいか、家具・素材・照明のご希望と納期をお知らせください。3Dウォークスルーは、同じ場所を異なる角度から見たパースを3点以上そろえて制作します。今回の制作分、お客様からのご支給分、過去の制作分を組み合わせられます。
+
+同じ1室または外構1か所のセットには、3Dウォークスルーとパース3カットまでが含まれます。完成したパースの一部や3Dの確認画像をご覧いただき、ご了承後にお支払いをご案内します。ご入金を確認してから納品します。
+
+[**制作費を試算・相談する**](https://sekisan.bizai-evo.com/#artcalc)　｜　[セット内容とPR用Web掲載の案内](https://sekisan.bizai-evo.com/#studio)　｜　[自主制作6案と図面56枚](JW-AI-Agent-3D.md)
 
 [建築積算・施工計画書の作成支援を見る](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/Jw-CAD-AI-Estimation.md)　｜　[AI支援工房のプロフィール](https://github.com/evoaimaster-cyber)

@@ -1,29 +1,43 @@
-# JW AI Agent 3D｜図面から歩ける空間へ
+# JW AI Agent 3D｜図面から数量を拾い、完成後の空間を歩く
 
 **JW-CAD AI Agent ＋ 3D Engine**　｜　AI支援工房
 
-[新作｜外構の8工程を3Dで見る](https://bizai-evo.com/jw-agent-3d/case06.html)　／　[6案をブラウザで見る](https://bizai-evo.com/jw-agent-3d/)　／　[開発のきっかけを読む](https://note.com/rob_ai_master/n/nee10f9bd1383)
+[**積算の料金を試算する**](https://sekisan.bizai-evo.com/#estimate)　｜　[**パース・3Dの制作費を試算する**](https://sekisan.bizai-evo.com/#artcalc)　｜　[**6案をブラウザーで見る**](https://bizai-evo.com/jw-agent-3d/)
 
-カフェの北窓を60cm広げると、外がよく見える席が増えそうです。見積ではどこが変わるでしょうか。第1案では、窓の面積が1.08㎡増え、北面の塗装が同じ面積だけ減ります。窓本体は別途見積です。このように、**見た目の変化と、数量や金額が動いた理由**を一緒に確認するための作例を用意しました。
+工務店の見積担当者には、図面のどの寸法を使い、何を差し引いたかが分かる数量表を。お施主さまとの打ち合わせには、仕上がりを伝えるパースと、実際の目線で歩ける3Dを用意します。
+
+| 確かめたいこと | 自主制作のサンプル |
+|---|---|
+| 和室を仕事室に変えるとき、壁紙は何㎡必要か | [開口部の控除とExcelの納品見本](https://sekisan.bizai-evo.com/#sample) |
+| 満席のカフェで椅子を引いたら、人が通れるか | [7卓の店内を歩く](https://bizai-evo.com/jw-agent-3d/nagi-seats.html#free) ・ [満席での寸法を読む](https://bizai-evo.com/jw-agent-3d/nagi-full.html) |
+| 塀のコンクリートの中で、柵はどう固定されるか | [根元を3Dで透視する](https://bizai-evo.com/jw-agent-3d/case06.html#fix) ・ [断面図で見る](https://bizai-evo.com/jw-agent-3d/case06.html#section) |
+
+[開発のきっかけを読む（note）](https://note.com/rob_ai_master/n/nee10f9bd1383)
+
+<a id="downloads"></a>
 
 ## 図面・積算資料のダウンロード
 
-CADがない方も各作例の「図面」から直接拡大できます。第1〜5案はJWW原本・図面集PDF・数量と概算見積のExcelを収録。第6案には外構と基礎のJWW、工程パースとオフライン体験版を収録しています。
+図面はブラウザーで拡大できます。第1〜5案のZIPにはJWW・図面集PDF・数量と概算見積のExcelが入っています。第6案は配置図と断面説明図のJWW・SVG、工程パース11枚、完成パース4枚と工程の説明です。
 
-| 自主制作事例 | Webで図面を開く | 図面集 | 数量・見積 | JWW一式 |
+| 自主制作事例 | Webで図面を開く | 図面集・パース | 数量・見積 | 一式 |
 |---|---:|---|---|---|
 | [01　凪珈琲](https://bizai-evo.com/jw-agent-3d/case01.html) | [2枚](https://bizai-evo.com/jw-agent-3d/case01.html#drawings) | [PDF](assets/jw-agent-3d/plan01.pdf) | [Excel](assets/jw-agent-3d/estimate01.xlsx) | [ZIP](assets/jw-agent-3d/draw01.zip) |
 | [02　木庭の家](https://bizai-evo.com/jw-agent-3d/case02.html) | [36枚](https://bizai-evo.com/jw-agent-3d/case02.html#drawings) | [PDF](assets/jw-agent-3d/plan02.pdf) | [Excel](assets/jw-agent-3d/estimate02.xlsx) | [ZIP](assets/jw-agent-3d/draw02.zip) |
 | [03　日向の平屋](https://bizai-evo.com/jw-agent-3d/case03.html) | [8枚](https://bizai-evo.com/jw-agent-3d/case03.html#drawings) | [PDF](assets/jw-agent-3d/plan03.pdf) | [Excel](assets/jw-agent-3d/estimate03.xlsx) | [ZIP](assets/jw-agent-3d/draw03.zip) |
 | [04　風の仕事室](https://bizai-evo.com/jw-agent-3d/case04.html) | [4枚](https://bizai-evo.com/jw-agent-3d/case04.html#drawings) | [PDF](assets/jw-agent-3d/plan04.pdf) | [Excel](assets/jw-agent-3d/estimate04.xlsx) | [ZIP](assets/jw-agent-3d/draw04.zip) |
 | [05　窓辺の書棚](https://bizai-evo.com/jw-agent-3d/case05.html) | [4枚](https://bizai-evo.com/jw-agent-3d/case05.html#drawings) | [PDF](assets/jw-agent-3d/plan05.pdf) | [Excel](assets/jw-agent-3d/estimate05.xlsx) | [ZIP](assets/jw-agent-3d/draw05.zip) |
-| [06　外構工事のアプローチ](https://bizai-evo.com/jw-agent-3d/case06.html) | [2枚](https://bizai-evo.com/jw-agent-3d/case06.html#drawings) | [パース24枚](https://bizai-evo.com/jw-agent-3d/case06-stages.jpg) | 見積なし | [ZIP](https://bizai-evo.com/jw-agent-3d/draw06.zip) |
+| [06　外構工事のアプローチ](https://bizai-evo.com/jw-agent-3d/case06.html) | [2枚](https://bizai-evo.com/jw-agent-3d/case06.html#drawings) | [パース15枚](https://bizai-evo.com/jw-agent-3d/case06.html#steps) | 見積なし | [ZIP](https://bizai-evo.com/jw-agent-3d/case06-e04.zip?v=11) |
 
-全56枚は第1〜5案の提案図・比較図54枚と、第6案の計画図2枚の合計です。第1〜5案はR1が提案、R0が変更前です。第6案はR2です。いずれも架空の計画で、金額は比較用の仮単価による試算です。実際の設計、施工、確認申請、発注には使用できません。
+全56枚には改訂前の比較図を含みます。第1〜5案の費用は仮単価による工事費の試算です。実際のご依頼にかかる作業料金は[見積アプリ](https://sekisan.bizai-evo.com/)でご確認ください。いずれも架空の計画です。施工、申請、発注には使えません。
 
 ## パースとウォークスルー
 
+**スマホ・パソコンのブラウザーで体験できます。** 専用アプリは不要です。スマホでは自由歩行の画面で床や通路をタップして移動し、指でドラッグして見回します。パソコンでは矢印キーで歩き、マウスで視線を変えられます。
+
 [仕事室でカーテンを試す](https://bizai-evo.com/jw-agent-3d/case04.html#walk)　／　[二階建ての階段を体験する](https://bizai-evo.com/jw-agent-3d/case02.html#walk)
+
+「風の仕事室」や「木庭の家」では、次の操作を試せます。
 
 1. 「パース」で窓を見て、カーテンを開閉します。無地・縦縞・格子の3種類を選べます。
 2. 「360°で見回す」で2地点を切り替えます。画面をドラッグして、窓や家具の方向へ視線を動かせます。
@@ -35,13 +49,13 @@ CADがない方も各作例の「図面」から直接拡大できます。第1�
 
 ### 01　凪珈琲
 
-**7卓・20席の配置を体験する**　[自由に歩く・ブラインドを試す](https://bizai-evo.com/jw-agent-3d/nagi-seats.html) ｜ [満席パース5枚・着席寸法](https://bizai-evo.com/jw-agent-3d/nagi-full.html)
+**7卓・20席の配置を体験する**　[自由に歩く・ブラインドを試す](https://bizai-evo.com/jw-agent-3d/nagi-seats.html#free) ｜ [満席パース5枚・着席寸法](https://bizai-evo.com/jw-agent-3d/nagi-full.html)
 
-西のベンチ側に14人、南窓側に6人。レジ前で椅子を350mm引くと、通路幅は960mmから610mmになります。20人と22人の座り方を図で比較できます。人物入りのパースはイメージで、寸法は配置データと3Dモデルで検討しました。追加家具とブラインドは下記の仕上見積には含めていません。
+西のベンチ側に14人、南窓側に6人。自由歩行では空席の状態で動線を確認できます。レジ前で椅子を350mm引くと、通路幅は960mmから610mmになります。20人と22人の座り方を図で比較できます。人物入りのパースはイメージで、寸法は配置データと3Dモデルで検討しました。追加家具とブラインドは下記の仕上見積には含めていません。
 
 床48㎡の店舗。北窓の幅を1.8mから2.4mにすると、北の壁塗装は14.385㎡から13.305㎡へ。仕上8項目の概算は1,058,220円。窓本体・設備の価格は含めていません。
 
-[積算表](https://bizai-evo.com/jw-agent-3d/case01.html#cost) ｜ [窓幅の切替](https://bizai-evo.com/jw-agent-3d/nagi.html) ｜ [制作記事](https://note.com/rob_ai_master/n/n332feb756346)
+[手描き風のモノクロ・水彩](https://bizai-evo.com/jw-agent-3d/case01.html#sketch) ｜ [24秒の動画](https://bizai-evo.com/jw-agent-3d/case01.html#movie) ｜ [積算表](https://bizai-evo.com/jw-agent-3d/case01.html#cost) ｜ [窓幅の切替](https://bizai-evo.com/jw-agent-3d/nagi.html) ｜ [制作記事](https://note.com/rob_ai_master/n/n332feb756346)
 
 ### 02　木庭の家
 
@@ -75,32 +89,31 @@ CADがない方も各作例の「図面」から直接拡大できます。第1�
 
 <a id="exterior-06"></a>
 
-### 06　外構工事のアプローチ｜外構工事の未来予想図
+### 06　外構工事のアプローチ｜着工前から完成までの12工程
 
-[**8工程を3Dで体験する**](https://bizai-evo.com/jw-agent-3d/case06.html) ｜ [埋戻し前の基礎から見る](https://bizai-evo.com/jw-agent-3d/case06.html#kiso) ｜ [24枚のパースを一覧で見る](https://bizai-evo.com/jw-agent-3d/case06-stages.jpg)
+[**門扉を開けて玄関まで歩く**](https://bizai-evo.com/jw-agent-3d/case06.html#walk)　｜　[**着工前から3Dで見る**](https://bizai-evo.com/jw-agent-3d/case06.html#work-1)　｜　[**工程パースを見比べる**](https://bizai-evo.com/jw-agent-3d/case06.html#steps)
 
-[<img src="https://bizai-evo.com/jw-agent-3d/case06-r2-2-3.jpg" alt="埋戻し前の基礎。広い底盤の上に門柱と袖壁の立上りが見える" width="45%">](https://bizai-evo.com/jw-agent-3d/case06.html#kiso) [<img src="https://bizai-evo.com/jw-agent-3d/case06-r2-2-7.jpg" alt="同じ位置から見た植栽後の門柱と袖壁" width="45%">](https://bizai-evo.com/jw-agent-3d/case06.html)
+[<img src="https://bizai-evo.com/jw-agent-3d/case06-e04-work05.jpg" alt="底盤の打設後、塀に続く鉄筋が立ち上がった様子" width="48%">](https://bizai-evo.com/jw-agent-3d/case06.html#kiso) [<img src="https://bizai-evo.com/jw-agent-3d/case06-e04-front.jpg?v=11" alt="庭の植栽と、道路から奥に設けた門扉を正面から見た完成図" width="48%">](https://bizai-evo.com/jw-agent-3d/case06.html#walk)
 
-門柱と袖壁を支える基礎は、土を戻すとほとんど見えません。「基礎寄り」を選び、工程04「基礎露出」と05「埋戻し」を切り替えてみてください。完成後の同じ場所を、工事の途中まで巻き戻して確認できます。
+道路境界から門扉まで1.8m、門扉から玄関まで4.0m。訪問者が敷地内で呼び出し、門扉を開けて玄関へ進むまでを体験できます。
 
-| 工程 | 見比べるところ |
+| 工程 | 3Dで見るポイント |
 |---|---|
-| 01 着工前 → 02 掘削後 | 玄関への通路を残して、左右のどこに基礎を設けるか |
-| 03 砕石・型枠 → 04 基礎露出 | 底盤の上で、門柱を受ける立上りと袖壁を受ける部分の幅がどう違うか |
-| 05 埋戻し → 06 門柱・袖壁 | 埋め戻したあとに残る部分と、その上に載る門柱の位置 |
-| 07 舗装直後 → 08 植栽後 | 木が入る前後で、門から玄関への見通しがどう変わるか |
+| 01 着工前 → 02 掘削 → 03 砕石・底盤型枠 | [掘削全景](https://bizai-evo.com/jw-agent-3d/case06.html#excavation)で、道路側の塀から門扉の足元までを確認 |
+| 04 配筋 → 05 底盤打設後 | [鉄筋を組んだ状態](https://bizai-evo.com/jw-agent-3d/case06.html#rebar)と[コンクリートを打った後](https://bizai-evo.com/jw-agent-3d/case06.html#kiso)で、縦筋がどこまで続くかを比較 |
+| 06 型枠・支柱の仮固定 → 07 脱型 | [塀の上に残した穴](https://bizai-evo.com/jw-agent-3d/case06.html#work-7)と、奥で門扉を支える柱の位置を確認 |
+| 08 埋戻し・柵柱の差し込み → 09 横格子と柵柱の固定 | [柵柱の根元を透視](https://bizai-evo.com/jw-agent-3d/case06.html#fix)し、赤茶の鉄筋、緑の柱、黄色のモルタルを見分ける |
+| 10 舗装 → 11 門扉 → 12 植栽・完成 | [門扉を付けた段階](https://bizai-evo.com/jw-agent-3d/case06.html#work-11)と[完成後](https://bizai-evo.com/jw-agent-3d/case06.html#walk)で玄関への見通しを比較 |
 
-「3Dで歩く」では、スマホで通路をタップして移動し、ドラッグして見回せます。工程を進めても、立ち位置と視線はそのままです。パソコンでは矢印キーにも対応しています。
+[配置図 E-04](https://bizai-evo.com/jw-agent-3d/case06.html#drawings)　｜　[塀の基礎と柵柱の断面 E-05](https://bizai-evo.com/jw-agent-3d/case06.html#section)　｜　[図面とパース一式（ZIP）](https://bizai-evo.com/jw-agent-3d/case06-e04.zip?v=11)
 
-[外構と基礎の図面を開く](https://bizai-evo.com/jw-agent-3d/case06.html#drawings) ｜ [JWW 2枚・パース24枚・オフライン体験版を保存する（ZIP 18 MB）](https://bizai-evo.com/jw-agent-3d/draw06.zip)
-
-門柱の間は1,500mm、舗装の計画面積は11.10㎡です。時間軸は8つの工程を表し、実際の日数は設定していません。基礎の形状・寸法は表示用の仮定です。構造設計、現場の施工手順、工事見積は含みません。
+基礎・配筋・固定方法は工程を説明するための仮定です。地盤や荷重、使用する製品は未確定です。この作例には構造設計と工事見積を含みません。
 
 ## 制作のご相談
 
-積算は工種と対象図、パースは見たい場所と希望のアングルをお知らせください。納期と資料の有無を伺い、オンラインで作業範囲と費用をご案内します。
+- [建築積算・数量拾いの料金を試算する](https://sekisan.bizai-evo.com/#estimate)　工種と対象範囲を選べます。[数量表・内訳書・質疑書の見本](https://sekisan.bizai-evo.com/#sample)もご覧ください。
+- [内観・外観パースと3Dウォークスルーの制作費を試算する](https://sekisan.bizai-evo.com/#artcalc)　同じ1室または外構1か所のセットには、3Dとパース最大3カットが含まれます。お手持ちのパースもご相談ください。
 
-**メールで直接ご相談ください。** [info@bizai-evo.com](mailto:info@bizai-evo.com?subject=%E5%BB%BA%E7%AF%89%E7%A9%8D%E7%AE%97%E3%83%BB%E3%83%91%E3%83%BC%E3%82%B9%E5%88%B6%E4%BD%9C%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87)
+[info@bizai-evo.com](mailto:info@bizai-evo.com) へ直接ご相談いただけます。初回は作業内容・規模・希望納期だけをお知らせください。図面や指定書式の送付には、ご相談後にご案内する専用ページをご利用ください。
 
-- [建築積算・図面照査　1工種5,000円〜](mailto:info@bizai-evo.com?subject=%E5%BB%BA%E7%AF%89%E7%A9%8D%E7%AE%97%E3%83%BB%E6%95%B0%E9%87%8F%E6%8B%BE%E3%81%84%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87)
-- [店舗内装パース・3Dウォークスルー　15,000円〜](mailto:info@bizai-evo.com?subject=%E3%83%91%E3%83%BC%E3%82%B9%E3%83%BB3D%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%82%B9%E3%83%AB%E3%83%BC%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87)
+[ご依頼から納品まで](https://sekisan.bizai-evo.com/#steps)　｜　[積算の詳しい説明](Jw-CAD-AI-Estimation.md)　｜　[書斎の昼景と夕景](Jw-CAD-Perspective.md)　｜　[プロフィールに戻る](https://github.com/evoaimaster-cyber)
