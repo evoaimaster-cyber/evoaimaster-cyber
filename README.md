@@ -22,7 +22,7 @@
 | [3Dウォークスルー](https://sekisan.bizai-evo.com/#studio) | スマホやPCのブラウザーで建物内を歩いて見回せる3D。作業工程の順次表示にも対応し、ご希望により .blend データも納品。 | パース制作後に追加7,500円（税込） |
 | [SNSショート動画](https://sekisan.bizai-evo.com/#shortVideo) | パース・3Dウォークスルーやお持ちの素材からSNS向けの縦型動画を制作。MP4で納品。 | 個別見積（単品） |
 | [外観ラフ寸法からのパース](https://sekisan.bizai-evo.com/#photo) | 敷地・建物の概略寸法をもとに外観パースを制作。 | ご相談 |
-| [壁パネル用画像](https://sekisan.bizai-evo.com/#wallart) | 制作パース・持込画像・所蔵ARTを大判印刷用に拡大。300dpi対応。A0以上は仕上がり寸法に応じてご相談。画像データを納品。 | **800円～**　[料金表](https://sekisan.bizai-evo.com/wall-prices.html) |
+| [画像アップスケール](https://sekisan.bizai-evo.com/#wallart) | 個人の方も、AI画像・写真・制作パース・所蔵ARTをポスター・店頭POP・壁パネル用の大判印刷データに拡大。300dpi対応。A0以上は仕上がり寸法に応じてご相談。印刷用画像データはGmailで納品（ZIP添付／Google Drive共有）。相談先 [evoai.master@gmail.com](mailto:evoai.master@gmail.com)。 | **1,000円～**（持込＋1,000円／点）　[料金表](https://sekisan.bizai-evo.com/wall-prices.html) |
 
 正式な料金・納期は資料とご依頼範囲を確認してからご案内します。初回のメールに図面・仕様書・御社指定のフォーマットを添付してお送りいただけます。クラウドワークスなどからのご依頼にも対応します。
 
