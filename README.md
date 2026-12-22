@@ -2,53 +2,31 @@
 
 ロボット・FAの上流エンジニアとして、自動化の企画・構想、機構の3D CAD設計、ロボットのプログラミングに携わってきました。ロボットシミュレーターに携わった経験は20年です。
 
-[**R-SIMでロボットと治具の干渉を確認する**](https://bizai-evo.com/cad-robot/r-sim/)　｜　[**ロボット・FAと3D設備の作例**](https://github.com/evoaimaster-cyber/MLR-SIM)　｜　[**建築の作例とご依頼**](https://sekisan.bizai-evo.com/)
+[**R-SIMでロボットと治具の干渉を確認する**](https://bizai-evo.com/cad-robot/r-sim/)　｜　[**ロボット・FAと3D設備の作例**](https://github.com/evoaimaster-cyber/MLR-SIM)　｜　[**積算-Evo｜サービスのご案内**](https://sekisan.bizai-evo.com/)
 
-## 建築積算・パース・3Dウォークスルーを承ります
+## 積算-Evo｜サービス開始
 
-工務店・リフォーム会社の方へ。**一室の床の数量拾い**から、**お施主さまに見せる内観・外観パース**まで、全国からオンラインでご相談いただけます。
+**ビズアイ-エボ：AI支援工房**では、工務店・リフォーム会社向けの建築積算・CAD製図・パース・3D制作の請負サービスを開始しました。
 
-[**積算の料金を試算する**](https://sekisan.bizai-evo.com/#estimate)　｜　[**パース・3Dの制作費を試算する**](https://sekisan.bizai-evo.com/#artcalc)　｜　[**納品見本を見る**](https://sekisan.bizai-evo.com/#sample)
+[**積算-Evo 公式サイト・ご相談**](https://sekisan.bizai-evo.com/)　｜　[**3Dウォークスルー作例を見る**](https://sekisan.bizai-evo.com/examples.html)
 
-### 図面から拾った数量を、Excelで確認する
+### サービス内容
 
-[八畳の和室を仕事室に改修する作例](https://sekisan.bizai-evo.com/#sample)では、壁の面積34.56㎡から窓2.16㎡と戸1.80㎡を引き、壁紙を **30.60㎡** と計算しました。  
-設計図書をもとにJw_cadで必要な箇所を製図・計測し、図番や計算式を追える数量表と内訳書を作成します。図面によって寸法や仕様が異なり、数量に影響するときは、質疑書にまとめます。
+| サービス | ご依頼内容・納品物 | 料金（暫定） |
+|---|---|---|
+| [積算・数量拾い](https://sekisan.bizai-evo.com/#estimate) | 図面の全項目または指定工種・項目の数量拾い。計算根拠付きの数量表・数量内訳書（Excel）。PDF図面の場合は拾い図（JWW・DXF）も納品。 | **今なら1フロア・1工種＝1,000円** |
+| [PDF図面の再製図](https://sekisan.bizai-evo.com/#redraw) | PDFの平面図・立面図などをJw_cadで再製図し、JWW・DXFで納品。 | 1枚300円 |
+| [スケッチ・写真・古い図面からの図面化](https://sekisan.bizai-evo.com/#sketch) | 手描きの間取り、現場写真、古い図面から編集できる図面を作成。JWW・DXFで納品。 | 1枚500円 |
+| [Blenderで3D化](https://sekisan.bizai-evo.com/#rdModel) | 当社で1棟分の再製図を終えた建物を3D化。編集用の .blend データを納品。 | 追加5,000円／棟 |
+| [図面からのパース](https://sekisan.bizai-evo.com/#planPerspective) | 住宅・店舗の内観・外観を、ご希望の画風（写実風・モノクロ・水彩）で制作。 | 3枚7,500円～（税込） |
+| [3Dウォークスルー](https://sekisan.bizai-evo.com/#studio) | スマホやPCのブラウザーで建物内を歩いて見回せる3D。作業工程の順次表示にも対応し、ご希望により .blend データも納品。 | パース制作後に追加7,500円（税込） |
+| [SNSショート動画](https://sekisan.bizai-evo.com/#shortVideo) | パース・3Dウォークスルーやお持ちの素材からSNS向けの縦型動画を制作。MP4で納品。 | 個別見積（単品） |
+| [外観ラフ寸法からのパース](https://sekisan.bizai-evo.com/#photo) | 敷地・建物の概略寸法をもとに外観パースを制作。 | ご相談 |
+| [壁パネル用画像](https://sekisan.bizai-evo.com/#wallart) | 制作パース・持込画像・所蔵ARTを大判印刷用に拡大。300dpi対応。A0以上は仕上がり寸法に応じてご相談。画像データを納品。 | ご相談 |
 
-[積算の進め方と指定書式への対応](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/Jw-CAD-AI-Estimation.md)　｜　[仕事室の改修を工程別に見る](https://bizai-evo.com/jw-agent-3d/case04.html#cost)
+正式な料金・納期は資料とご依頼範囲を確認してからご案内します。初回のメールに図面・仕様書・御社指定のフォーマットを添付してお送りいただけます。クラウドワークスなどからのご依頼にも対応します。
 
-### パースで仕上がりを見て、スマホで歩く
-
-[<img src="https://bizai-evo.com/jw-agent-3d/nagi-cafe-20seats.png" alt="凪珈琲の満席イメージ。7卓の店内を歩く" width="48%">](https://bizai-evo.com/jw-agent-3d/nagi-seats.html#free) [<img src="https://bizai-evo.com/jw-agent-3d/case06-e04-front.jpg?v=11" alt="外構工事のアプローチ。門扉を開けて玄関まで歩く" width="48%">](https://bizai-evo.com/jw-agent-3d/case06.html#walk)
-
-**[凪珈琲の店内を歩く](https://bizai-evo.com/jw-agent-3d/nagi-seats.html#free)　｜　48㎡・7卓・20席**  
-レジ横の椅子を350mm引くと、通路幅は960mmから610mmに。空席の店内を歩き、[満席のパース5枚と着席寸法](https://bizai-evo.com/jw-agent-3d/nagi-full.html)で、すれ違いにくい場所を確かめられます。  
-[モノクロと水彩のスケッチ](https://bizai-evo.com/jw-agent-3d/case01.html#sketch)　｜　[24秒のショート動画](https://bizai-evo.com/jw-agent-3d/case01.html#movie)
-
-**[外構工事のアプローチ](https://bizai-evo.com/jw-agent-3d/case06.html#walk)　｜　門扉を開けて玄関まで歩く**  
-訪問者が道路に立たずに呼び出せるよう、門扉を道路境界から1.8m奥に設けました。着工前から完成までの12工程を切り替え、完成後は隠れる鉄筋や柵柱の根元も確認できます。  
-[掘削から見る](https://bizai-evo.com/jw-agent-3d/case06.html#excavation)　｜　[底盤打設後の鉄筋](https://bizai-evo.com/jw-agent-3d/case06.html#kiso)　｜　[柵柱の固定を透視する](https://bizai-evo.com/jw-agent-3d/case06.html#fix)
-
-専用アプリは不要です。スマホでは床や通路をタップして移動し、指でドラッグして見回せます。パソコンでは矢印キーで歩けます。
-
-### [JW AI Agent 3D｜図面と3Dで見る6つの自主制作事例](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md)
-
-[6案・図面56枚をブラウザーで見る](https://bizai-evo.com/jw-agent-3d/)　｜　[図面・数量表・概算見積をダウンロードする](https://github.com/evoaimaster-cyber/evoaimaster-cyber/blob/main/JW-AI-Agent-3D.md#downloads)
-
-| 作例 | 確認できること | 図面 | 拾いと概算 |
-|---|---|---:|---|
-| [凪珈琲](https://bizai-evo.com/jw-agent-3d/case01.html) | 北窓を広げると塗装は1.08㎡減少 | [2枚](https://bizai-evo.com/jw-agent-3d/case01.html#drawings) | [仕上8項目](https://bizai-evo.com/jw-agent-3d/case01.html#cost) |
-| [木庭の家](https://bizai-evo.com/jw-agent-3d/case02.html) | 階段を上り、2階の拡張と予算差を確認 | [36枚](https://bizai-evo.com/jw-agent-3d/case02.html#drawings) | [26項目の予算](https://bizai-evo.com/jw-agent-3d/case02.html#cost) |
-| [日向の平屋](https://bizai-evo.com/jw-agent-3d/case03.html) | 総予算から土地代の上限を逆算 | [8枚](https://bizai-evo.com/jw-agent-3d/case03.html#drawings) | [2案の比較](https://bizai-evo.com/jw-agent-3d/case03.html#cost) |
-| [風の仕事室](https://bizai-evo.com/jw-agent-3d/case04.html) | 畳の撤去、工事直後、家具配置後の比較 | [4枚](https://bizai-evo.com/jw-agent-3d/case04.html#drawings) | [改修の工程別](https://bizai-evo.com/jw-agent-3d/case04.html#cost) |
-| [窓辺の書棚](https://bizai-evo.com/jw-agent-3d/case05.html) | 収納が5区画増えると、板は何枚増えるか | [4枚](https://bizai-evo.com/jw-agent-3d/case05.html#drawings) | [2台と3台](https://bizai-evo.com/jw-agent-3d/case05.html#cost) |
-| [外構工事のアプローチ](https://bizai-evo.com/jw-agent-3d/case06.html) | 門扉の開閉と基礎から完成までの12工程 | [2枚](https://bizai-evo.com/jw-agent-3d/case06.html#drawings) | [基礎断面図](https://bizai-evo.com/jw-agent-3d/case06.html#section)・見積なし |
-
-すべて架空の計画です。図面の枚数は改訂前の比較図を含みます。第1〜5案の見積は仮単価による試算です。第6案の基礎は説明用の仮定で、施工・発注には使えません。
-
-**ご相談は [見積アプリ](https://sekisan.bizai-evo.com/) または [info@bizai-evo.com](mailto:info@bizai-evo.com) へ。** 初回は作業内容・規模・希望納期をお知らせください。図面や指定書式は、後ほどご案内する専用ページでお預かりします。
-
-[積算のご案内（note）](https://note.com/rob_ai_master/n/nb0b0a18f1673)　｜　[パース制作のご案内（note）](https://note.com/rob_ai_master/n/n78813dc37066)
+**ご相談は [積算-Evo](https://sekisan.bizai-evo.com/) または [info@bizai-evo.com](mailto:info@bizai-evo.com) へ。**
 
 ## ロボット・FAとAIアプリ開発
 
